@@ -19,7 +19,7 @@ const addToCart = createSlice({
       localStorage.setItem("cart", JSON.stringify(state.items));
     },
     res: (state) => {
-      state.value = 0;
+      state.items = [];
     },
   },
 });
